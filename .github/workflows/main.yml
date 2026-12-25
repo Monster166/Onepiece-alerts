@@ -27,7 +27,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python Check.py
 
-      - name: 1200
+      - name: Save last chapter
         run: |
           git config --global user.name "github-actions"
           git config --global user.email "github-actions@github.com"
